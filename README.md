@@ -2,7 +2,7 @@
 
 ## 1. About the Project
 
-**Bytez** is a full-stack food delivery web application built with the **MERN stack** (MongoDB, Express, React, Node.js). Customers can browse a menu by category, add dishes to a cart, place orders, and pay online through **Stripe Checkout**. A separate **admin panel** lets restaurant staff manage menu items, track and update orders, and view registered users.
+**Bytez** is a full-stack food delivery web application built with the **MERN stack** (MongoDB, Express, React, Node.js). Customers can browse a menu by category, add dishes to a cart and place orders. Online payment through **Stripe Checkout** is written into the code but **not configured yet** (see the note below). A separate **admin panel** lets restaurant staff manage menu items, track and update orders, and view registered users.
 
 The project is split into three apps:
 
@@ -28,7 +28,7 @@ The project is split into three apps:
 - 🍽️ Browse food items and filter by category (Veg, Non-Veg, Pizza, Rolls, Desserts, etc.)
 - 🛒 Add / remove items in a cart that is saved to the user's account
 - 🔐 User registration and login with JWT authentication
-- 💳 Secure online payment using Stripe Checkout, with payment verification
+- 💳 Stripe Checkout integration *(in progress, not configured yet)*
 - 📦 "My Orders" page to view past orders and their delivery status
 - 📱 Responsive UI
 
@@ -58,7 +58,7 @@ The project is split into three apps:
 | **Backend** | Node.js, Express.js |
 | **Database** | MongoDB with Mongoose |
 | **Authentication** | JSON Web Tokens (JWT), bcrypt |
-| **Payments** | Stripe |
+| **Payments** | Stripe *(not configured yet)* |
 | **File Uploads** | Multer |
 
 ### Architecture
@@ -67,7 +67,7 @@ The project is split into three apps:
 React Frontend ─┐
                 ├──► Express REST API ──► MongoDB
 React Admin ────┘          │
-                           └──► Stripe (payments)
+                           └──► Stripe (payments, not configured yet)
 ```
 
 ---
@@ -77,7 +77,6 @@ React Admin ────┘          │
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (v18 or later) and npm
 - A MongoDB database (local or [MongoDB Atlas](https://www.mongodb.com/atlas))
-- A [Stripe](https://stripe.com/) account (test mode keys are fine)
 
 ### Step 1 – Clone the repository
 ```bash
@@ -96,8 +95,6 @@ Create a `.env` file inside `backend/` (copy `backend/.env.example`) and fill in
 ```env
 MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret
-STRIPE_SECRET_KEY=your_stripe_secret_key
-STRIPE_WEBHOOK_SECRET=your_stripe_webhook_secret
 FRONTEND_URL=http://localhost:5173
 PORT=4000
 ```
@@ -136,5 +133,10 @@ Vite will start it on the next free port (usually **http://localhost:5174**).
 ### Creating an admin account
 Register a normal user through the customer app, then in MongoDB change that user's `role` field from `"user"` to `"admin"`. You can then log in to the admin panel with those credentials.
 
-### Testing payments
-Use Stripe's test card `4242 4242 4242 4242` with any future expiry date and any CVC.
+### ⚠️ Payments (Stripe) – not configured yet
+The Stripe Checkout code is in `backend/controllers/orderController.js`, but no Stripe account is connected yet, so **placing an order will fail at the payment step**. Everything else (browsing, cart, login, admin panel) works without Stripe.
+
+To enable payments later, add your Stripe test secret key to `backend/.env`:
+```env
+STRIPE_SECRET_KEY=sk_test_...
+```
