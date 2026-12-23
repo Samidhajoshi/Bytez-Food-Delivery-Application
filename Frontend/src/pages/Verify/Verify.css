@@ -1,0 +1,33 @@
+.verify {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.verify-spinner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.verify-spinner p {
+    font-size: 18px;
+    color: #5a2a82;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 5px solid #e8dbf5;
+    border-top-color: #7b2ff7;
+    border-radius: 50%;
+    animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}

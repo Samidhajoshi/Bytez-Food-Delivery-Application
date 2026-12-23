@@ -12,6 +12,10 @@ import remove_icon_red from './remove_icon_red.png'
 import twitter_icon from './twitter_icon.png'
 import linkedin_icon from './linkedin_icon.png'
 import facebook_icon from './facebook_icon.png'
+import play_store from './play_store.ico'
+import app_store from './app_store.ico'
+import app_download from './app_download.ico'
+import cross_icon from './cross_icon.ico'
 
 // food images
 import briyani from './briyani.jpg'
@@ -56,6 +60,10 @@ export const assets = {
     linkedin_icon,
     twitter_icon,
     facebook_icon,
+    app_store,
+    play_store,
+    app_download,
+    cross_icon,
 
     briyani,
     chicken_shwarma_roll,

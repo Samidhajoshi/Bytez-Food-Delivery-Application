@@ -1,0 +1,48 @@
+.orders-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0;
+}
+
+.orders-header .page-title { margin-bottom: 24px; }
+
+.refresh-btn { margin-bottom: 24px; }
+
+.order-items-cell {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    max-width: 220px;
+}
+
+.item-chip {
+    background: var(--primary-bg);
+    color: var(--primary);
+    border-radius: 6px;
+    padding: 3px 8px;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.address-cell p { font-size: 13px; }
+.addr-detail { color: var(--text-muted); font-size: 12px; margin-top: 2px; }
+.order-amount { font-weight: 700; color: var(--primary); }
+
+.status-select {
+    padding: 7px 10px;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-main);
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.status-select:focus { border-color: var(--primary); }
+
+.orders-loading { display: flex; justify-content: center; padding: 60px; }

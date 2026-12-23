@@ -1,0 +1,140 @@
+.place-order{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+    margin: 60px auto;
+    width: 100%;
+}
+
+.place-order-left{
+    flex: 1;
+    max-width: 700px;
+}
+
+.place-order-left .title{
+    font-size: 30px;
+    font-weight: 600;
+    color: #2f2440;
+    margin-bottom: 25px;
+}
+
+.place-order-left input{
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    border: 1px solid #e4dff0;
+    border-radius: 12px;
+    outline: none;
+    font-size: 15px;
+    background: #fcfbff;
+    color: #2d2d2d;
+    transition: all 0.25s ease;
+    box-sizing: border-box;
+}
+
+.place-order-left input:focus{
+    border-color: #8a6bbf;
+    box-shadow: 0 0 0 4px rgba(138,107,191,0.12);
+}
+
+.multi-fields{
+    display: flex;
+    gap: 16px;
+}
+
+.place-order-right{
+    width: 380px;
+}
+
+.cart-summary{
+    background: #ffffff;
+    border: 1px solid #ebe6f5;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 12px 35px rgba(90, 70, 130, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    position: sticky;
+    top: 100px;
+}
+
+.cart-total{
+    width: 100%;
+}
+
+.cart-total-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 16px 0;
+    color: #4a4560;
+    font-size: 15px;
+}
+
+.cart-total hr{
+    border: none;
+    height: 1px;
+    background: #ebe6f5;
+    margin: 18px 0;
+}
+
+.total-final{
+    color: #2f2440;
+    font-weight: 600;
+}
+
+.total-final h3{
+    margin: 0;
+}
+
+.cart-summary button{
+    width: 100%;
+    padding: 15px;
+
+    border: 1px solid #d7c5f7;
+    border-radius: 12px;
+
+    background: #f1eaff;
+    color: #6d4db8;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cart-summary button:hover{
+    background: #e8ddff;
+    border-color: #c9b2f5;
+    box-shadow: 0 6px 20px rgba(124,92,181,0.12);
+    transform: translateY(-2px);
+}
+
+.cart-summary button:active{
+    transform: translateY(0);
+}
+
+@media (max-width: 900px){
+
+    .place-order{
+        flex-direction: column;
+    }
+
+    .place-order-right{
+        width: 100%;
+    }
+
+    .cart-summary{
+        position: static;
+    }
+
+    .multi-fields{
+        flex-direction: column;
+        gap: 0;
+    }
+}

@@ -1,0 +1,22 @@
+.app-download {
+    background-color: #f8f8f8;
+    padding: 40px 20px;
+    text-align: center;
+    font-size: max(3vw,20px);
+}
+.app-download-platforms {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+.app-download-platforms img {
+    width: 150px;
+    height: auto;
+    transition:0.5s;
+    cursor: pointer;
+}
+.app-download-platforms img:hover {
+   transition: 0.5s;
+   transform: scale(1.1);
+}

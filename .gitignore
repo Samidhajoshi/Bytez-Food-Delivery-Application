@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+dist-ssr/
+
+# Logs
+*.log
+
+# OS / editor files
+desktop.ini
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
